@@ -1,8 +1,8 @@
-# Campus Bites
+
 <h1 align="center">
   Campus Bites
   <br>
-  University Cafeteria Website
+  Cafeteria Website
 </h1>
 
 <p align="center">
